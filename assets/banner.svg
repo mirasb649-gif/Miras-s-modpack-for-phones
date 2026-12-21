@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 860" width="1600" height="860">
+  
+  <defs>
+    <radialGradient id="bgIconGrad" cx="50%" cy="46%" r="62%">
+      <stop offset="0%" stop-color="#16422e"/>
+      <stop offset="48%" stop-color="#0b1f16"/>
+      <stop offset="100%" stop-color="#060c09"/>
+    </radialGradient>
+
+    <linearGradient id="bgBannerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07110d"/>
+      <stop offset="42%" stop-color="#0e261b"/>
+      <stop offset="100%" stop-color="#060d0a"/>
+    </linearGradient>
+
+    <radialGradient id="auraGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1dfa82" stop-opacity="0.44"/>
+      <stop offset="55%" stop-color="#10b860" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#060c09" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="rayFadeGrad" cx="0" cy="0" r="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38ff9c" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#1dfa82" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#1dfa82" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="topGodRay" cx="46%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#38ff9c" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#14804a" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#060c09" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="phoneSide3D" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#47ffc0"/>
+      <stop offset="45%" stop-color="#16c978"/>
+      <stop offset="100%" stop-color="#0b7a5c"/>
+    </linearGradient>
+
+    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9eff6e"/>
+      <stop offset="50%" stop-color="#1dfa82"/>
+      <stop offset="100%" stop-color="#14a86b"/>
+    </linearGradient>
+
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#38ff8e"/>
+      <stop offset="38%" stop-color="#14cc6e"/>
+      <stop offset="75%" stop-color="#094a31"/>
+      <stop offset="100%" stop-color="#062118"/>
+    </linearGradient>
+
+    <linearGradient id="grassTopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9dff4f"/>
+      <stop offset="100%" stop-color="#52c724"/>
+    </linearGradient>
+
+    <linearGradient id="leftEmeraldOuter" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#18ad5d"/>
+      <stop offset="100%" stop-color="#0c6e3b"/>
+    </linearGradient>
+
+    <linearGradient id="leftGemGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4aff9d"/>
+      <stop offset="55%" stop-color="#14db73"/>
+      <stop offset="100%" stop-color="#098f4a"/>
+    </linearGradient>
+
+    <linearGradient id="rightEmeraldOuter" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0e7840"/>
+      <stop offset="100%" stop-color="#064524"/>
+    </linearGradient>
+
+    <linearGradient id="rightGemGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17bd66"/>
+      <stop offset="100%" stop-color="#076334"/>
+    </linearGradient>
+
+    <linearGradient id="boltGrad" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#fff985"/>
+      <stop offset="50%" stop-color="#b6ff3b"/>
+      <stop offset="100%" stop-color="#22e36e"/>
+    </linearGradient>
+
+    <linearGradient id="boltInnerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8ff66"/>
+      <stop offset="100%" stop-color="#45f27c"/>
+    </linearGradient>
+
+    <linearGradient id="textMainGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="58%" stop-color="#f2f7f4"/>
+      <stop offset="100%" stop-color="#cad9d1"/>
+    </linearGradient>
+
+    <linearGradient id="pillBgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#133828" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#091c14" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <linearGradient id="pillStrokeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5cff9d"/>
+      <stop offset="100%" stop-color="#19b866"/>
+    </linearGradient>
+
+    <filter id="heavyShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#010503" flood-opacity="0.85"/>
+    </filter>
+
+    <filter id="softShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+
+    <filter id="textDropShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#020805" flood-opacity="0.9"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="860" fill="url(#bgBannerGrad)"/>
+
+  <rect width="1600" height="860" fill="url(#topGodRay)"/>
+  <g opacity="0.07" fill="#4aff9d">
+    <polygon points="740,-40 520,860 660,860"/>
+    <polygon points="780,-40 820,860 980,860"/>
+    <polygon points="820,-40 1120,860 1290,860"/>
+  </g>
+
+  <g opacity="0.55">
+    <polygon points="60,526.2 125.0,560 60,593.8 -5.0,560" fill="#122b20"/><polygon points="-5.0,560 60,593.8 60,913.8 -5.0,880" fill="#0b1c15"/><polygon points="60,593.8 125.0,560 125.0,880 60,913.8" fill="#07130e"/><polygon points="145,588.8 205.0,620 145,651.2 85.0,620" fill="#122b20"/><polygon points="85.0,620 145,651.2 145,911.2 85.0,880" fill="#0b1c15"/><polygon points="145,651.2 205.0,620 205.0,880 145,911.2" fill="#07130e"/><polygon points="35,631.4 90.0,660 35,688.6 -20.0,660" fill="#122b20"/><polygon points="-20.0,660 35,688.6 35,928.6 -20.0,900" fill="#0b1c15"/><polygon points="35,688.6 90.0,660 90.0,900 35,928.6" fill="#07130e"/><polygon points="1490,553.6 1560.0,590 1490,626.4 1420.0,590" fill="#122b20"/><polygon points="1420.0,590 1490,626.4 1490,916.4 1420.0,880" fill="#0b1c15"/><polygon points="1490,626.4 1560.0,590 1560.0,880 1490,916.4" fill="#07130e"/><polygon points="1390,616.2 1455.0,650 1390,683.8 1325.0,650" fill="#122b20"/><polygon points="1325.0,650 1390,683.8 1390,923.8 1325.0,890" fill="#0b1c15"/><polygon points="1390,683.8 1455.0,650 1455.0,890 1390,923.8" fill="#07130e"/><polygon points="1560,618.8 1620.0,650 1560,681.2 1500.0,650" fill="#122b20"/><polygon points="1500.0,650 1560,681.2 1560,921.2 1500.0,890" fill="#0b1c15"/><polygon points="1560,681.2 1620.0,650 1620.0,890 1560,921.2" fill="#07130e"/><polygon points="1275,678.8 1335.0,710 1275,741.2 1215.0,710" fill="#122b20"/><polygon points="1215.0,710 1275,741.2 1275,931.2 1215.0,900" fill="#0b1c15"/><polygon points="1275,741.2 1335.0,710 1335.0,900 1275,931.2" fill="#07130e"/><polygon points="760,716.4 815.0,745 760,773.6 705.0,745" fill="#122b20"/><polygon points="705.0,745 760,773.6 760,933.6 705.0,905" fill="#0b1c15"/><polygon points="760,773.6 815.0,745 815.0,905 760,933.6" fill="#07130e"/><polygon points="860,741.4 915.0,770 860,798.6 805.0,770" fill="#122b20"/><polygon points="805.0,770 860,798.6 860,938.6 805.0,910" fill="#0b1c15"/><polygon points="860,798.6 915.0,770 915.0,910 860,938.6" fill="#07130e"/>
+  </g>
+
+  <rect x="135" y="165" width="15" height="15" rx="3" fill="#3dff9b" opacity="0.52"/>
+<rect x="625" y="150" width="11" height="11" rx="3" fill="#3dff9b" opacity="0.52"/>
+<rect x="660" y="415" width="13" height="13" rx="3" fill="#3dff9b" opacity="0.52"/>
+<rect x="695" y="515" width="9" height="9" rx="3" fill="#3dff9b" opacity="0.52"/>
+<rect x="190" y="610" width="12" height="12" rx="3" fill="#3dff9b" opacity="0.52"/>
+<rect x="610" y="670" width="11" height="11" rx="3" fill="#3dff9b" opacity="0.52"/>
+<rect x="1485" y="185" width="12" height="12" rx="3" fill="#3dff9b" opacity="0.52"/>
+<rect x="1345" y="135" width="9" height="9" rx="3" fill="#3dff9b" opacity="0.52"/>
+
+  
+    <g transform="translate(395,435) scale(0.98)">
+      <!-- Ambient emerald glow behind emblem -->
+      <circle cx="10" cy="0" r="350" fill="url(#auraGlow)"/>
+
+      <!-- Soft radially-faded sunburst speed rays (zero blunt hard ends!) -->
+      <g fill="url(#rayFadeGrad)">
+        <polygon points="0,0 -430,-175 -385,-255"/>
+        <polygon points="0,0 -450,35 -435,-55"/>
+        <polygon points="0,0 -355,235 -410,155"/>
+        <polygon points="0,0 395,-210 440,-120"/>
+        <polygon points="0,0 450,25 430,105"/>
+        <polygon points="0,0 345,240 400,175"/>
+      </g>
+
+      <!-- Tilted Google Pixel Android Smartphone (-14 deg) -->
+      <g transform="rotate(-14)">
+        <rect x="-198" y="-335" width="382" height="686" rx="58" fill="#020805" opacity="0.75" filter="url(#heavyShadow)"/>
+
+        <!-- Right-side Google Pixel Power & Volume buttons -->
+        <rect x="174" y="-175" width="14" height="58" rx="6" fill="#1dd67a" stroke="#07120d" stroke-width="6"/>
+        <rect x="174" y="-92" width="14" height="105" rx="6" fill="#17b868" stroke="#07120d" stroke-width="6"/>
+
+        <!-- 3D Left/Bottom Metallic Rim Extrusion -->
+        <rect x="-198" y="-336" width="378" height="680" rx="58" fill="url(#phoneSide3D)" stroke="#07120d" stroke-width="14"/>
+
+        <!-- Main Front Chassis Frame (Smooth Left Edge, Thin Even Bezels) -->
+        <rect x="-178" y="-344" width="366" height="674" rx="54" fill="#0d1714" stroke="#07120d" stroke-width="12"/>
+        <!-- Neon Emerald Rim Highlight -->
+        <rect x="-172" y="-338" width="354" height="662" rx="49" fill="none" stroke="url(#rimGrad)" stroke-width="5.5"/>
+
+        <!-- Inner Glowing Android Display -->
+        <rect x="-158" y="-324" width="326" height="634" rx="40" fill="url(#screenGrad)"/>
+
+        <!-- Diagonal Glass Reflection Sheen -->
+        <polygon points="-158,-324 95,-324 -158,90" fill="#ffffff" opacity="0.11"/>
+        <polygon points="168,-180 168,310 -90,310" fill="#04170f" opacity="0.38"/>
+
+        <!-- Subtle top speaker slit on bezel -->
+        <rect x="-32" y="-333" width="64" height="4" rx="2" fill="#1e332b"/>
+
+        <!-- Classic Google Pixel Centered Circular Punch-Hole Camera -->
+        <circle cx="5" cy="-294" r="13.5" fill="#08110e" stroke="#0d261c" stroke-width="2.5"/>
+        <circle cx="5" cy="-294" r="5.5" fill="#142e28"/>
+        <circle cx="3" cy="-296" r="2.2" fill="#5ce6b8" opacity="0.85"/>
+      </g>
+
+      <!-- 3D Isometric Voxel Grass-Emerald Cube Bursting Out -->
+      <polygon points="32.0,50.0 210.4,153.0 32.0,256.0 -146.4,153.0" fill="#021009" opacity="0.60" filter="url(#softShadow)"/>
+<polygon points="22.0,-188.0 200.4,-85.0 200.4,121.0 22.0,224.0 -156.4,121.0 -156.4,-85.0" fill="#07120d" stroke="#07120d" stroke-width="15.4" stroke-linejoin="round"/>
+<polygon points="22.0,-188.0 200.4,-85.0 22.0,18.0 -156.4,-85.0" fill="url(#grassTopGrad)"/>
+<polygon points="22.0,-188.0 66.6,-162.25 22.0,-136.5 -22.6,-162.25" fill="#abff5e" opacity="0.72"/>
+<polygon points="44.3,-149.38 88.9,-123.62 66.6,-110.75 22.0,-136.5" fill="#5fd62b" opacity="0.72"/>
+<polygon points="133.5,-123.62 178.1,-97.88 133.5,-72.12 88.9,-97.88" fill="#98f74d" opacity="0.72"/>
+<polygon points="-22.6,-136.5 22.0,-110.75 -22.6,-85.0 -67.2,-110.75" fill="#57cc25" opacity="0.72"/>
+<polygon points="66.6,-110.75 111.2,-85.0 66.6,-59.25 22.0,-85.0" fill="#b5ff6e" opacity="0.72"/>
+<polygon points="88.9,-72.12 133.5,-46.38 111.2,-33.5 66.6,-59.25" fill="#52c421" opacity="0.72"/>
+<polygon points="-89.5,-123.62 -44.9,-97.88 -89.5,-72.12 -134.1,-97.88" fill="#92f249" opacity="0.72"/>
+<polygon points="-22.6,-85.0 22.0,-59.25 -22.6,-33.5 -67.2,-59.25" fill="#56c924" opacity="0.72"/>
+<polygon points="22.0,-59.25 66.6,-33.5 22.0,-7.75 -22.6,-33.5" fill="#a6ff5c" opacity="0.72"/>
+<polygon points="-89.5,-72.12 -44.9,-46.38 -67.2,-33.5 -111.8,-59.25" fill="#86eb3f" opacity="0.72"/>
+<polygon points="22.0,-33.5 66.6,-7.75 22.0,18.0 -22.6,-7.75" fill="#4db81d" opacity="0.72"/>
+<polygon points="-156.4,-85.0 22.0,18.0 22.0,224.0 -156.4,121.0" fill="url(#leftEmeraldOuter)"/>
+<polygon points="-134.1,-15.47 -0.3,61.78 -0.3,185.38 -134.1,108.12" fill="#0b5e36"/>
+<polygon points="-120.72,7.7 -13.68,69.5 -13.68,162.2 -120.72,100.4" fill="url(#leftGemGrad)"/>
+<polygon points="-111.8,20.57 -56.05,52.76 -111.8,84.95" fill="#c4ffe0" opacity="0.72"/>
+<polygon points="-156.4,-38.65 -134.1,-25.78 -134.1,-14.19 -156.4,-27.06" fill="#073b20" opacity="0.82"/>
+<polygon points="-156.4,-85.0 -134.1,-72.12 -134.1,-25.78 -156.4,-38.65" fill="#5ee332"/>
+<polygon points="-134.1,-7.75 -111.8,5.12 -111.8,16.71 -134.1,3.84" fill="#073b20" opacity="0.82"/>
+<polygon points="-134.1,-72.12 -111.8,-59.25 -111.8,5.12 -134.1,-7.75" fill="#4ed124"/>
+<polygon points="-111.8,-18.05 -89.5,-5.18 -89.5,6.41 -111.8,-6.46" fill="#073b20" opacity="0.82"/>
+<polygon points="-111.8,-59.25 -89.5,-46.38 -89.5,-5.18 -111.8,-18.05" fill="#5ee332"/>
+<polygon points="-89.5,25.72 -67.2,38.6 -67.2,50.19 -89.5,37.31" fill="#073b20" opacity="0.82"/>
+<polygon points="-89.5,-46.38 -67.2,-33.5 -67.2,38.6 -89.5,25.72" fill="#4ed124"/>
+<polygon points="-67.2,18.0 -44.9,30.88 -44.9,42.46 -67.2,29.59" fill="#073b20" opacity="0.82"/>
+<polygon points="-67.2,-33.5 -44.9,-20.62 -44.9,30.88 -67.2,18.0" fill="#5ee332"/>
+<polygon points="-44.9,18.0 -22.6,30.88 -22.6,42.46 -44.9,29.59" fill="#073b20" opacity="0.82"/>
+<polygon points="-44.9,-20.62 -22.6,-7.75 -22.6,30.88 -44.9,18.0" fill="#4ed124"/>
+<polygon points="-22.6,54.05 -0.3,66.93 -0.3,78.51 -22.6,65.64" fill="#073b20" opacity="0.82"/>
+<polygon points="-22.6,-7.75 -0.3,5.12 -0.3,66.93 -22.6,54.05" fill="#5ee332"/>
+<polygon points="-0.3,51.47 22.0,64.35 22.0,75.94 -0.3,63.06" fill="#073b20" opacity="0.82"/>
+<polygon points="-0.3,5.12 22.0,18.0 22.0,64.35 -0.3,51.47" fill="#4ed124"/>
+<polygon points="22.0,18.0 200.4,-85.0 200.4,121.0 22.0,224.0" fill="url(#rightEmeraldOuter)"/>
+<polygon points="44.3,61.78 178.1,-15.47 178.1,108.12 44.3,185.38" fill="#063d23"/>
+<polygon points="57.68,69.5 164.72,7.7 164.72,100.4 57.68,162.2" fill="url(#rightGemGrad)"/>
+<polygon points="22.0,69.5 44.3,56.62 44.3,68.21 22.0,81.09" fill="#042916" opacity="0.85"/>
+<polygon points="22.0,18.0 44.3,5.12 44.3,56.62 22.0,69.5" fill="#3cb51c"/>
+<polygon points="44.3,43.75 66.6,30.88 66.6,42.46 44.3,55.34" fill="#042916" opacity="0.85"/>
+<polygon points="44.3,5.12 66.6,-7.75 66.6,30.88 44.3,43.75" fill="#339e16"/>
+<polygon points="66.6,59.2 88.9,46.32 88.9,57.91 66.6,70.79" fill="#042916" opacity="0.85"/>
+<polygon points="66.6,-7.75 88.9,-20.62 88.9,46.32 66.6,59.2" fill="#3cb51c"/>
+<polygon points="88.9,25.72 111.2,12.85 111.2,24.44 88.9,37.31" fill="#042916" opacity="0.85"/>
+<polygon points="88.9,-20.62 111.2,-33.5 111.2,12.85 88.9,25.72" fill="#339e16"/>
+<polygon points="111.2,25.72 133.5,12.85 133.5,24.44 111.2,37.31" fill="#042916" opacity="0.85"/>
+<polygon points="111.2,-33.5 133.5,-46.38 133.5,12.85 111.2,25.72" fill="#3cb51c"/>
+<polygon points="133.5,-7.75 155.8,-20.62 155.8,-9.04 133.5,3.84" fill="#042916" opacity="0.85"/>
+<polygon points="133.5,-46.38 155.8,-59.25 155.8,-20.62 133.5,-7.75" fill="#339e16"/>
+<polygon points="155.8,5.12 178.1,-7.75 178.1,3.84 155.8,16.71" fill="#042916" opacity="0.85"/>
+<polygon points="155.8,-59.25 178.1,-72.12 178.1,-7.75 155.8,5.12" fill="#3cb51c"/>
+<polygon points="178.1,-28.35 200.4,-41.22 200.4,-29.64 178.1,-16.76" fill="#042916" opacity="0.85"/>
+<polygon points="178.1,-72.12 200.4,-85.0 200.4,-41.22 178.1,-28.35" fill="#339e16"/>
+<polyline points="-156.4,-85.0 22.0,18.0 200.4,-85.0" fill="none" stroke="#c8ff82" stroke-width="3.5" stroke-linecap="round" opacity="0.88"/>
+<line x1="22.0" y1="18.0" x2="22.0" y2="224.0" stroke="#082416" stroke-width="3.5" opacity="0.7"/>
+<polygon points="22.0,-188.0 200.4,-85.0 200.4,121.0 22.0,224.0 -156.4,121.0 -156.4,-85.0" fill="none" stroke="#07120d" stroke-width="10.3" stroke-linejoin="round"/>
+
+      <!-- Electric Golden-Lime Lightning Bolt Slicing Across Front-Right -->
+      <g transform="translate(105, -45)">
+        <polygon points="150,-250 -52,24 40,24 -88,242 146,-34 42,-34"
+                 fill="#031009" opacity="0.65" transform="translate(-8, 16)" filter="url(#softShadow)"/>
+        <!-- Thick Dark Armor Contour with full sharp miter tips -->
+        <polygon points="150,-250 -52,24 40,24 -88,242 146,-34 42,-34"
+                 fill="url(#boltGrad)" stroke="#07120d" stroke-width="19" stroke-linejoin="round"/>
+        <!-- Crisp Inner Bevel Highlights -->
+        <polygon points="135,-225 -38,14 40,14 22,-16" fill="#ffffcf" opacity="0.72"/>
+        <polygon points="40,24 -68,205 126,-24 42,-24" fill="url(#boltInnerGrad)" opacity="0.85"/>
+      </g>
+    </g>
+    
+
+  <g filter="url(#textDropShadow)">
+    <text x="1120" y="395"
+          text-anchor="middle"
+          font-family="'Segoe UI Black', 'Arial Black', Impact, sans-serif"
+          font-weight="900"
+          font-size="226"
+          letter-spacing="5"
+          fill="url(#textMainGrad)"
+          stroke="#07120d"
+          stroke-width="34"
+          stroke-linejoin="round"
+          paint-order="stroke fill">MMFP</text>
+  </g>
+
+  <text x="1120" y="488"
+        text-anchor="middle"
+        font-family="'Segoe UI', 'Arial', sans-serif"
+        font-weight="800"
+        font-size="40"
+        letter-spacing="2.8"
+        fill="#bcf7d6">MIRAS’S MODPACK FOR PHONES</text>
+
+  
+        <g transform="translate(745,555)" filter="url(#heavyShadow)">
+          <rect width="360" height="68" rx="34" fill="url(#pillBgGrad)" stroke="url(#pillStrokeGrad)" stroke-width="3"/>
+          <rect x="6" y="5" width="348" height="58" rx="29" fill="none" stroke="#a6ffd0" stroke-width="1" opacity="0.18"/>
+          <text x="180.0" y="43"
+                text-anchor="middle"
+                font-family="'Segoe UI', 'Arial', sans-serif"
+                font-weight="800"
+                font-size="25"
+                letter-spacing="1.6"
+                fill="#ffffff">OPTIMIZED FPS</text>
+        </g>
+        
+        <g transform="translate(1135,555)" filter="url(#heavyShadow)">
+          <rect width="360" height="68" rx="34" fill="url(#pillBgGrad)" stroke="url(#pillStrokeGrad)" stroke-width="3"/>
+          <rect x="6" y="5" width="348" height="58" rx="29" fill="none" stroke="#a6ffd0" stroke-width="1" opacity="0.18"/>
+          <text x="180.0" y="43"
+                text-anchor="middle"
+                font-family="'Segoe UI', 'Arial', sans-serif"
+                font-weight="800"
+                font-size="25"
+                letter-spacing="1.6"
+                fill="#ffffff">TUNED CONFIGS</text>
+        </g>
+        
+        <g transform="translate(745,646)" filter="url(#heavyShadow)">
+          <rect width="360" height="68" rx="34" fill="url(#pillBgGrad)" stroke="url(#pillStrokeGrad)" stroke-width="3"/>
+          <rect x="6" y="5" width="348" height="58" rx="29" fill="none" stroke="#a6ffd0" stroke-width="1" opacity="0.18"/>
+          <text x="180.0" y="43"
+                text-anchor="middle"
+                font-family="'Segoe UI', 'Arial', sans-serif"
+                font-weight="800"
+                font-size="25"
+                letter-spacing="1.6"
+                fill="#ffffff">QUALITY OF LIFE</text>
+        </g>
+        
+        <g transform="translate(1135,646)" filter="url(#heavyShadow)">
+          <rect width="360" height="68" rx="34" fill="url(#pillBgGrad)" stroke="url(#pillStrokeGrad)" stroke-width="3"/>
+          <rect x="6" y="5" width="348" height="58" rx="29" fill="none" stroke="#a6ffd0" stroke-width="1" opacity="0.18"/>
+          <text x="180.0" y="43"
+                text-anchor="middle"
+                font-family="'Segoe UI', 'Arial', sans-serif"
+                font-weight="800"
+                font-size="25"
+                letter-spacing="1.6"
+                fill="#ffffff">MAIN &amp; LITE</text>
+        </g>
+        
+</svg>

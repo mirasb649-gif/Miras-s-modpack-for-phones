@@ -1,0 +1,32 @@
+name: Suggestion / Config Feedback
+description: Suggest a mobile optimization, config tweak, or QoL improvement for MMFP
+title: "[Suggestion]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Proposal
+      description: What mod, config setting, or documentation improvement are you suggesting?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reasoning
+    attributes:
+      label: Why does this help mobile players?
+      description: Share FPS/RAM/frame-pacing measurements, compatibility notes, or device context if available.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: target
+    attributes:
+      label: Target Edition
+      options:
+        - Both (MMFP & MMFP Lite)
+        - MMFP (Main only)
+        - MMFP Lite only
+        - Documentation / GitHub
+    validations:
+      required: true

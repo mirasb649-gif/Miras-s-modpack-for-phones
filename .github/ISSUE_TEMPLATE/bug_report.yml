@@ -1,0 +1,105 @@
+name: Bug / Crash Report
+description: Report a crash, rendering glitch, or performance issue in MMFP or MMFP Lite
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Before submitting:**
+        - Modern Sodium does **not** support legacy **GL4ES / Holy GL4ES** — use **Freedreno (KGSL)**, **LTW (OpenGL ES 3)**, or **MobileGlues**.
+        - **Known issue (`26.1.2` + `LTW`):** `Xaero's World Map` crashes `libltw.so` on Minecraft `26.1.2`. Use **Freedreno (KGSL)** / **MobileGlues**, switch to **MMFP Lite**, or play on Minecraft `26.2+`.
+
+  - type: dropdown
+    id: edition
+    attributes:
+      label: MMFP Edition
+      options:
+        - MMFP (Main)
+        - MMFP Lite
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: MMFP & Minecraft Version
+      description: Example - 3.4.0 on Minecraft 26.3
+      placeholder: 3.4.0 on Minecraft 26.3
+    validations:
+      required: true
+
+  - type: input
+    id: device
+    attributes:
+      label: Smartphone / Device Model & SoC
+      description: Include chipset/GPU if known (Snapdragon/Adreno, Dimensity/Mali, Exynos, Apple, PC GPU)
+      placeholder: Galaxy S24 Ultra (Snapdragon 8 Gen 3 / Adreno 750)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: launcher
+    attributes:
+      label: Launcher
+      options:
+        - MojoLauncher
+        - Zalith Launcher
+        - Amethyst Launcher
+        - FoldCraft Launcher
+        - PojavLauncher
+        - Desktop Launcher (PC)
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: renderer
+    attributes:
+      label: Graphics Renderer
+      options:
+        - Freedreno (KGSL / Turnip)
+        - LTW (OpenGL ES 3)
+        - MobileGlues
+        - Zink (Vulkan)
+        - Desktop OpenGL (PC)
+        - Legacy GL4ES / Holy GL4ES (Unsupported)
+        - Other / Not sure
+    validations:
+      required: true
+
+  - type: input
+    id: ram_jvm
+    attributes:
+      label: Allocated RAM & JVM Arguments
+      description: Example - 4096 MB, Java 25 ZGC flags
+      placeholder: 4096 MB, -XX:+UseZGC -XX:+UseCompactObjectHeaders -XX:+UseStringDeduplication
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened & Steps to Reproduce
+      description: Describe the crash/bug, when it happens (startup, entering world, shaders enabled, etc.), and whether you added any extra mods.
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Crash Log (`latest.log` / `hs_err_pid.log`)
+      description: Paste the relevant log lines or attach/link the full log file (e.g. mclo.gs).
+      render: text
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-submission Checklist
+      options:
+        - label: I tested with an unmodified MMFP release (or listed all extra mods/resource packs above).
+          required: true
+        - label: I am using a supported modern renderer (not legacy GL4ES / Holy GL4ES).
+          required: true
