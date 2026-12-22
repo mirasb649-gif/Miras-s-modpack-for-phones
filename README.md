@@ -5,7 +5,7 @@
     <img src="https://img.shields.io/modrinth/dt/mirass-modpack-for-phones?label=Modrinth%20Downloads&logo=modrinth&color=1bd96a&style=flat-square" alt="Modrinth Downloads" />
   </a>
   <a href="https://modrinth.com/modpack/mirass-modpack-for-phones/versions">
-    <img src="https://img.shields.io/badge/Minecraft-26.1.2%20%7C%2026.2%20%7C%2026.3-62b47a?style=flat-square" alt="Minecraft Versions" />
+    <img src="https://img.shields.io/badge/Minecraft-26.1.2%20%7C%2026.2%20%7C%2026.3%20%7C%2026.4.1%20(Beta)-62b47a?style=flat-square" alt="Minecraft Versions" />
   </a>
   <a href="https://fabricmc.net/">
     <img src="https://img.shields.io/badge/Loader-Fabric%200.20.1-dbb692?style=flat-square" alt="Fabric Loader" />
@@ -147,7 +147,7 @@ The shader is disabled by default to avoid additional graphics load.
 | **All Resource Packs** | ✅ | ✅ |
 | **Simplified Feature Set** | ❌ | ✅ |
 
-See [`MODLIST.md`](./MODLIST.md) for the full version matrix across Minecraft `26.1.2`, `26.2`, and `26.3`.
+See [`MODLIST.md`](./MODLIST.md) for the full version matrix across Minecraft `26.1.2`, `26.2`, and `26.3` (plus `4.0.0-beta.1` Beta on `26.4.1`).
 
 ---
 
@@ -160,7 +160,7 @@ See [`MODLIST.md`](./MODLIST.md) for the full version matrix across Minecraft `2
 2. Click **"Create Instance"**.
 3. Go to **"Download a Modpack"**.
 4. Search for `Miras's Modpack for Phones` (or `MMFP`).
-5. Select the **MMFP** or **MMFP Lite** release matching your desired Minecraft version (`3.4.0` for `26.3`, `2.10.0` for `26.2`, `1.5.0` for `26.1.2`).
+5. Select the **MMFP** or **MMFP Lite** release matching your desired Minecraft version (`3.5.0` for `26.3`, `2.10.0` for `26.2`, `1.5.0` for `26.1.2`, or `4.0.0-beta.1` Beta for `26.4.1`).
 6. Click **"Install / Download"**.
 
 > Exact menu names may vary slightly depending on your launcher.

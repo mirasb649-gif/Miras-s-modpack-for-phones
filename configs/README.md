@@ -2,7 +2,7 @@
 
 Every `.mrpack` release of **MMFP** and **MMFP Lite** ships **only** intentionally tuned configuration files — zero unedited auto-generated config bloat.
 
-The current active releases (**`3.4.0`** for `26.3`, **`2.10.0`** for `26.2`, and **`1.5.0`** for `26.1.2`) share identical `overrides/` files within each edition:
+The current active releases (**`3.5.0`** for `26.3`, **`2.10.0`** for `26.2`, and **`1.5.0`** for `26.1.2`) share identical `overrides/` files within each edition:
 
 - **`configs/main/overrides/`** — **12 files** (Main `MMFP` edition)
 - **`configs/lite/overrides/`** — **7 files** (`MMFP Lite` edition)
