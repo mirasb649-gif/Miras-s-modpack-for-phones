@@ -16,8 +16,7 @@
 </p>
 
 > **Official downloads and changelogs are hosted exclusively on [Modrinth](https://modrinth.com/modpack/mirass-modpack-for-phones).**
-> Both **MMFP** (Main) and **MMFP Lite** are available in the **Versions** tab on Modrinth.
-> This GitHub repository is the official **open configuration reference, documentation hub, and issue tracker**.
+> This repository hosts MMFP's open config files, component matrix, documentation, and issue tracker.
 
 <p align="center">
   <a href="https://modrinth.com/modpack/mirass-modpack-for-phones"><b>Download on Modrinth</b></a>
@@ -31,192 +30,155 @@
 
 ---
 
-## Why MMFP?
+**MMFP (Miras's Modpack for Phones)** is a client-side Fabric modpack built and tested for Minecraft Java on smartphones (Android/iOS), and equally at home on low-end PCs. Instead of stacking every optimization mod on Modrinth, MMFP uses a conflict-free mod list with custom configs tuned for mobile CPUs, 3–4 GB RAM budgets, and high-DPI phone screens.
 
-**MMFP (Miras's Modpack for Phones)** is a Fabric client-side modpack designed specifically for mobile devices (Android/iOS), while also being suitable for low-end PCs. Its goal is to provide a fast, stable, visually appealing, and convenient Minecraft Java experience on smartphones by combining carefully selected performance mods, optimized default settings, and useful quality-of-life improvements.
-
-Mods and configurations are tested on real mobile hardware with ARM thermal limits, big.LITTLE CPUs, and 3–4 GB RAM budgets in mind — balancing frame pacing, stability, and visual quality without conflicting mod duplicates.
-
-> Prefer a lighter Minecraft experience? Try **MMFP Lite**, which retains the core performance optimizations, lightweight QoL features, and resource packs while removing more demanding and optional features.
+**MMFP Lite** is a lighter edition available alongside the main release in the **Versions** tab on Modrinth. It keeps the core optimization mods, mobile configs, lightweight QoL tools, and all resource packs, without shaders, dynamic lighting, connected textures, or the world map.
 
 ---
 
-## 🚀 Performance First
+## Performance & Mobile Tuning
 
-MMFP comes with pre-configured graphics settings and tuned mod configurations designed specifically for mobile devices out of the box. Every modified file included in the `.mrpack` archives is mirrored transparently in [`configs/`](./configs/README.md).
+Every modified game and mod config file included in the `.mrpack` archives is mirrored openly in [`configs/`](./configs/README.md):
 
-<details>
-<summary>Performance improvements include:</summary>
-
-- Reduced memory usage (`FerriteCore`, `ModernFix` dynamic resources, capped `Xaero` region cache)
-- Optimized rendering and optional sharp-UI 3D resolution scaling (`RenderScale`)
-- Controlled chunk mesh threads (`chunk_builder_threads: 2`) for ARM big.LITTLE stability
-- Optimized game logic and block entity rendering
-- Reduced unnecessary CPU/GPU work without breaking vanilla gameplay
-- Improved responsiveness and more consistent frame pacing
-
-</details>
+- **Mobile CPU thread control:** Sodium chunk mesh building is capped to `2` threads so ARM big.LITTLE smartphone chips do not saturate efficiency cores or throttle under movement.
+- **Sharp UI with 3D RenderScale (`U`):** Lower internal 3D render resolution to boost FPS on high-resolution screens while keeping menus, text, and touch controls crisp. Defaults to `100%` so it never double-scales with launcher resolution sliders.
+- **Low RAM and storage overhead:** Lazy model loading via ModernFix, reduced mipmap atlas footprint (`1x`), and capped region caching / disk writes in Xaero's World Map.
+- **No duplicate or vanilla-breaking mods:** Conflicting culling duplicates, redundant XP mergers, and non-vanilla redstone replacements are excluded; `.mrpack` archives include only manually modified config files.
 
 <details>
-<summary>Performance &amp; optimization mods:</summary>
+<summary>Included performance &amp; compatibility mods</summary>
 
-- **Sodium**
+- **Sodium** (+ **Sodium Extra** &amp; **Reese's Sodium Options**)
 - **Lithium**
 - **ModernFix**
 - **FerriteCore**
 - **ImmediatelyFast**
-- **RenderScale** — **Settings:** `U` *(or via Video Settings; defaults to `100%` to avoid double downscaling)*
+- **RenderScale** (settings key: `U`, or via Video Settings)
 - **Entity Culling**
 - **More Culling**
 - **Better Block Entities**
 - **Fast Noise**
 - **BadOptimizations**
 - **FastQuit**
-- **Podium** *(launch compatibility for PojavLauncher forks and Amethyst Launcher)*
+- **Podium** (launch compatibility for PojavLauncher forks and Amethyst Launcher)
 
 </details>
 
 ---
 
-## 🛠️ Quality of Life
+## Quality of Life & Visuals
 
-MMFP includes a carefully selected set of QoL features that improve everyday gameplay without unnecessarily increasing load on mobile hardware. MMFP Lite retains lightweight conveniences while excluding more demanding additions.
+Both editions include lightweight HUD utilities and 4 built-in resource packs (only **Translations for Sodium** is enabled by default). The main **MMFP** edition adds connected textures, a world map, dynamic lighting, and an optional pre-tuned shader pack (disabled by default; toggle with `K`).
 
 <details>
-<summary>Included QoL features:</summary>
+<summary>QoL mods, shader &amp; resource packs</summary>
 
-**Available in both MMFP and MMFP Lite:**
+**Included in both MMFP and MMFP Lite:**
 
-- **Mod Menu** (view installed mods and access their settings)
-- **AppleSkin** (additional hunger and saturation information)
-- **ZoomX** (zoom) — **Zoom:** `V`
-- **Durability Tooltip** (numerical item durability)
-- **Status Effect Bars** (progress bars showing remaining status effect durations)
-- **Language Reload** (faster language reloading and language fallbacks)
+- **Mod Menu** (mod list and configuration screens)
+- **AppleSkin** (hunger and saturation overlay)
+- **ZoomX** (zoom, key: `V`)
+- **Durability Tooltip** (numeric item durability)
+- **Status Effect Bars** (remaining duration bars on HUD)
+- **Language Reload** (fast language switching and fallbacks)
 
-**Additional features in the main MMFP edition:**
+**Main MMFP edition only:**
 
+- **Xaero's World Map** (fullscreen world map, key: `M`)
+- **LambDynamicLights** (dynamic lighting set to `Fastest`, entity/water checks disabled)
 - **Continuity** (connected textures)
-- **Xaero's World Map** (fullscreen world map and navigation) — **Open map:** `M`
-- **LambDynamicLights** (dynamic lighting from held items and other light sources)
+- **Iris Shaders** + **Miniature Shader** (configured to `Low` profile with 5-chunk shadow cap and duplicate hand lighting off; toggle key: `K`)
 
-</details>
-
----
-
-## 🎨 Additional Features
-
-The main MMFP edition includes an optional pre-configured shader pack, while both MMFP and MMFP Lite include the same curated collection of lightweight resource packs.
-
-<details>
-<summary>Pre-configured shader (MMFP only):</summary>
-
-- **Iris Shaders:** Provides support for shader packs.
-- **Miniature Shader:** A lightweight shader configured specifically for MMFP (`Profile: Low`, `shadowMapResolution=256`, `maxShadowRenderDistance=5`, player-only entity shadow, hand dynamic lighting off).
-- **Toggle shaders:** `K`
-
-The shader is disabled by default to avoid additional graphics load.
-
-</details>
-
-<details>
-<summary>Built-in Resource Packs (both editions):</summary>
+**Built-in resource packs (both editions):**
 
 - **Translations for Sodium** *(enabled by default)*
-- **Low On Fire** *(cleaner screen when burning)*
-- **Default Dark Mode** *(eye-friendly dark interfaces)*
-- **Low Shield** *(lowered position of the shield)*
+- **Default Dark Mode** *(dark UI theme)*
+- **Low On Fire** *(lower burning overlay)*
+- **Low Shield** *(lower held shield position)*
 
 </details>
 
 ---
 
-## ⚡ MMFP vs MMFP Lite
-
-**MMFP** is the main edition offering a balanced mix of performance, visual enhancements, and extra gameplay features, while **MMFP Lite** strips out heavier optional components for maximum simplicity and lower resource usage.
+## MMFP vs MMFP Lite
 
 | Feature | MMFP | MMFP Lite |
 | :--- | :---: | :---: |
 | **Core Performance Mods** | ✅ | ✅ |
-| **Optimized Configurations** | ✅ | ✅ |
+| **Tuned Mobile Configurations** | ✅ | ✅ |
 | **Lightweight QoL Mods** | ✅ | ✅ |
-| **Xaero's World Map** | ✅ | ❌ |
+| **Built-in Resource Packs (4)** | ✅ | ✅ |
+| **Xaero's World Map (`M`)** | ✅ | ❌ |
 | **Dynamic Lighting** | ✅ | ❌ |
-| **Connected Textures Support** | ✅ | ❌ |
-| **Included Shader Support** | ✅ | ❌ |
-| **All Resource Packs** | ✅ | ✅ |
-| **Simplified Feature Set** | ❌ | ✅ |
+| **Connected Textures** | ✅ | ❌ |
+| **Shader Support (`Miniature Shader`, `K`)** | ✅ | ❌ |
 
-See [`MODLIST.md`](./MODLIST.md) for the full version matrix across Minecraft `26.1.2`, `26.2`, and `26.3` (plus `4.0.0-beta.1` Beta on `26.4.1`).
+See [`MODLIST.md`](./MODLIST.md) for the full component matrix across Minecraft `26.1.2`, `26.2`, and `26.3` (plus `4.0.0-beta.1` Beta on `26.4.1`).
 
 ---
 
-## 📲 Installation
+## Installation
+
+Install directly from the built-in Modrinth catalog in **MojoLauncher**, **Zalith Launcher**, **Amethyst Launcher**, **FoldCraft**, or any `.mrpack`-compatible launcher, or import a downloaded `.mrpack` file manually.
 
 <details>
-<summary>Direct installation via launcher (Recommended):</summary>
+<summary>Direct installation via launcher</summary>
 
-1. Open a compatible launcher (such as **MojoLauncher**, **Zalith Launcher**, **Amethyst Launcher**, **FoldCraft Launcher**, or another launcher with Modrinth / `.mrpack` support).
-2. Click **"Create Instance"**.
-3. Go to **"Download a Modpack"**.
-4. Search for `Miras's Modpack for Phones` (or `MMFP`).
-5. Select the **MMFP** or **MMFP Lite** release matching your desired Minecraft version (`3.5.0` for `26.3`, `2.10.0` for `26.2`, `1.5.0` for `26.1.2`, or `4.0.0-beta.1` Beta for `26.4.1`).
-6. Click **"Install / Download"**.
-
-> Exact menu names may vary slightly depending on your launcher.
+1. Open your launcher and tap **Create Instance** (menu names vary slightly by launcher).
+2. Open **Download a Modpack** / **Modrinth**.
+3. Search for `Miras's Modpack for Phones` or `MMFP`.
+4. Pick the **MMFP** or **MMFP Lite** release (`3.5.0` for `26.3`, `2.10.0` for `26.2`, `1.5.0` for `26.1.2`, or `4.0.0-beta.1` Beta for `26.4.1`) and tap **Install**.
 
 </details>
 
 <details>
-<summary>Manual .mrpack import:</summary>
+<summary>Manual .mrpack import</summary>
 
 1. Download the **MMFP** or **MMFP Lite** `.mrpack` file for your Minecraft version from [Modrinth Versions](https://modrinth.com/modpack/mirass-modpack-for-phones/versions).
-2. In your launcher, choose **"Import .mrpack"** and select the downloaded file.
+2. In your launcher, select **Import .mrpack** and choose the downloaded file.
 
-⚠️ **Important:** Do not unzip the `.mrpack` file like a regular ZIP archive; compatible launchers import it directly as a complete modpack package.
+> **Important:** Do not extract the `.mrpack` file as a `.zip` archive. Import the `.mrpack` package directly through your launcher.
 
 </details>
 
 ---
 
-## 🎮 Recommended Renderers
+## Mobile Renderers
 
-Choosing an appropriate graphics renderer in your mobile launcher has a major impact on frame rates, stability, and shader compatibility.
+Modern Sodium requires an OpenGL 3.2+ / Vulkan mobile renderer: use **Freedreno (KGSL)**, **LTW (OpenGL ES 3)**, or **MobileGlues**. Legacy **GL4ES / Holy GL4ES** renderers are unsupported and crash on startup.
 
-| Renderer | FPS / Performance | Shaders (`Miniature Shader`) | Recommendation |
+| Renderer | Performance | Shaders (`Miniature Shader`) | Best Use Case |
 | :--- | :---: | :---: | :--- |
-| **Freedreno (KGSL)** | ⚡ High | ✅ Full support (with shadows) | **Best for main MMFP with shaders** *(Snapdragon / Adreno devices)* |
-| **LTW (OpenGL ES 3)** | 🚀 Highest | ⚠️ Partial (missing shadows) | **Best for maximum FPS without shaders, MMFP Lite &amp; non-Adreno GPUs** |
-| **Zink (Vulkan)** | ❌ Low | ✅ Full support | **Not recommended** due to significantly lower performance |
+| **Freedreno (KGSL)** | High | Full support (with shadows) | **Main MMFP with shaders** *(Snapdragon / Adreno only)* |
+| **LTW (OpenGL ES 3)** | Highest | Partial (no shadows) | **Maximum FPS without shaders, MMFP Lite &amp; Mali / Exynos GPUs** |
+| **Zink (Vulkan)** | Low | Full support | **Not recommended** (much lower FPS) |
 
-- **Playing with shaders?** Select **Freedreno (KGSL)** on Snapdragon (Adreno) devices for full shader and shadow support.
-- **Playing without shaders or using MMFP Lite?** Select **LTW (OpenGL ES 3)** for the highest overall FPS (also the primary choice for MediaTek / Mali and Exynos devices).
-- **Avoid Zink (Vulkan):** Although shaders render accurately, overall FPS is noticeably lower compared to Freedreno and LTW.
+- **With shaders on Snapdragon (Adreno):** pick **Freedreno (KGSL)** for full shadow support.
+- **Without shaders, on MMFP Lite, or on MediaTek (Mali) / Exynos:** pick **LTW (OpenGL ES 3)** for the highest raw FPS.
 
-⚠️ **Important:** Legacy **GL4ES / Holy GL4ES** renderers are **not supported** by modern Sodium and will crash on startup — always use **Freedreno (KGSL)**, **LTW (OpenGL ES 3)**, or **MobileGlues**.
-
-ℹ️ **Minecraft `26.1.2` note:** On `26.1.2`, the `LTW` renderer has a known driver crash (`libltw.so` PBO/BGRA texture upload bug) with **Xaero's World Map** in the main MMFP edition. On `26.1.2`, use **Freedreno (KGSL)** or **MobileGlues** for main MMFP, or choose **MMFP Lite** if playing on **LTW**. *(Minecraft `26.2+` works cleanly with `LTW` in both editions.)*
-
-> Tested on **Samsung Galaxy S24 Ultra** (Snapdragon 8 Gen 3 / Adreno) in MojoLauncher. Available renderers may vary across launchers and Android versions.
+> **Minecraft `26.1.2` + `LTW` note:** On `26.1.2`, `libltw.so` has a PBO/BGRA texture upload crash with **Xaero's World Map** in main MMFP. On `26.1.2`, use **Freedreno (KGSL)** / **MobileGlues** for main MMFP, or run **MMFP Lite** if using **LTW**. Minecraft `26.2+` works cleanly with `LTW` in both editions.
+>
+> *Tested on Samsung Galaxy S24 Ultra (Snapdragon 8 Gen 3 / Adreno 750) in MojoLauncher. Available renderers depend on your launcher and Android build.*
 
 ---
 
-## 💡 RAM Allocation &amp; Java Arguments
+## RAM & Java Arguments
 
-- **RAM:** **3 GB minimum**, **4 GB recommended** for most smartphones with sufficient system RAM. Never allocate your device's entire physical RAM to Minecraft.
+- **RAM allocation:** **3 GB minimum**, **4 GB recommended** on devices with 8 GB+ system RAM. Never assign all physical RAM to Minecraft; Android, the launcher, and the GPU driver need free memory outside the Java heap.
+- **JVM arguments:** Modern launchers pick the required Java runtime automatically. Optional flags below cut garbage-collection pauses and heap usage on phones:
 
 <details>
-<summary>Minecraft 26.1+ (Java 25) JVM arguments:</summary>
+<summary>Java 25 arguments (Minecraft 26.1+)</summary>
 
 ```text
 -XX:+UseZGC -XX:+UseCompactObjectHeaders -XX:+UseStringDeduplication
 ```
 
-- **ZGC** reduces garbage collection pauses and improves frame pacing.
-- **Compact Object Headers** reduce Java heap memory overhead.
-- **String Deduplication** saves additional memory by sharing duplicate strings.
+- `-XX:+UseZGC`: low-pause garbage collector for steadier frame pacing.
+- `-XX:+UseCompactObjectHeaders`: shrinks object header overhead in the Java heap.
+- `-XX:+UseStringDeduplication`: deduplicates identical strings in memory.
 
-> Configure RAM separately using your launcher's RAM slider. Do not add `-Xms` or `-Xmx` manually.
+Paste into your launcher's **Java Arguments / JVM Arguments** field. Set RAM via the launcher's RAM slider rather than adding `-Xms` or `-Xmx` manually.
 
 </details>
 
@@ -230,7 +192,7 @@ Choosing an appropriate graphics renderer in your mobile launcher has a major im
 ├── configs/
 │   ├── main/overrides/       # All 12 tuned config files shipped in MMFP (Main)
 │   ├── lite/overrides/       # All 7 tuned config files shipped in MMFP Lite
-│   └── README.md             # Engineering rationale for every config & exclusion
+│   └── README.md             # Technical notes for every config & exclusion
 ├── .github/ISSUE_TEMPLATE/   # Structured bug/crash report & feedback forms
 ├── MODLIST.md                # Full component & version matrix (26.1.2 / 26.2 / 26.3)
 ├── LICENSE                   # CC BY-NC-SA 4.0
@@ -239,17 +201,15 @@ Choosing an appropriate graphics renderer in your mobile launcher has a major im
 
 ---
 
-## Support &amp; Bug Reports
+## Bug Reports
 
-Found a crash, rendering glitch, or performance regression?
-
-1. Make sure you are running a supported renderer (**Freedreno (KGSL)**, **LTW (OpenGL ES 3)**, or **MobileGlues** — not `GL4ES`).
-2. Open an issue using the **[Bug / Crash Report form](https://github.com/mirasb649-gif/Miras-s-modpack-for-phones/issues/new/choose)**.
+1. Confirm you are using a supported renderer (**Freedreno (KGSL)**, **LTW (OpenGL ES 3)**, or **MobileGlues**, not `GL4ES`).
+2. Open an issue via the **[Bug / Crash Report form](https://github.com/mirasb649-gif/Miras-s-modpack-for-phones/issues/new/choose)**.
 3. Include your device model/SoC, launcher, renderer, MMFP version/edition, and your `latest.log` / `hs_err_pid.log`.
 
 ---
 
-## Credits &amp; License
+## Credits & License
 
-- Thanks to the creators of all the resource packs, shader packs, performance mods, and QoL mods included in MMFP.
+- Thanks to the authors of every mod, resource pack, and shader pack included in MMFP.
 - **License:** [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](./LICENSE).
