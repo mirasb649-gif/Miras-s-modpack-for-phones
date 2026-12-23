@@ -113,7 +113,7 @@ Both editions include lightweight HUD utilities and 4 built-in resource packs (o
 | **Connected Textures** | ✅ | ❌ |
 | **Shader Support (`Miniature Shader`, `K`)** | ✅ | ❌ |
 
-See [`MODLIST.md`](./MODLIST.md) for the full component matrix across Minecraft `26.1.2`, `26.2`, and `26.3` (plus `4.0.0-beta.1` Beta on `26.4.1`).
+See [`MODLIST.md`](./MODLIST.md) for the full component matrix across Minecraft `26.1.2`, `26.2`, and `26.3` (plus `4.0.0-beta.2` Beta on `26.4.1`).
 
 ---
 
@@ -127,7 +127,7 @@ Install directly from the built-in Modrinth catalog in **MojoLauncher**, **Zalit
 1. Open your launcher and tap **Create Instance** (menu names vary slightly by launcher).
 2. Open **Download a Modpack** / **Modrinth**.
 3. Search for `Miras's Modpack for Phones` or `MMFP`.
-4. Pick the **MMFP** or **MMFP Lite** release (`3.5.0` for `26.3`, `2.10.0` for `26.2`, `1.5.0` for `26.1.2`, or `4.0.0-beta.1` Beta for `26.4.1`) and tap **Install**.
+4. Pick the **MMFP** or **MMFP Lite** release (`3.5.0` for `26.3`, `2.10.0` for `26.2`, `1.5.0` for `26.1.2`, or `4.0.0-beta.2` Beta for `26.4.1`) and tap **Install**.
 
 </details>
 

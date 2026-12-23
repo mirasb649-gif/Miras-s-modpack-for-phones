@@ -6,7 +6,7 @@ Active releases use **Fabric Loader `0.20.1`**:
 
 Download official `.mrpack` builds and read full release changelogs on **[Modrinth](https://modrinth.com/modpack/mirass-modpack-for-phones/versions)**.
 
-> **Minecraft `26.4.1` (Beta):** **`4.0.0-beta.1`** (`28` components: `25` mods/libraries + `3` resource packs) is also available on the **Beta** channel on Modrinth while remaining components (`Fast Noise`, `FastQuit`, `Language Reload`, `More Culling`, `Podium`, `YetAnotherConfigLib`, `ZoomX`, `Low Shield`, `Miniature Shader`) await `26.4.1` updates.
+> **Minecraft `26.4.1` (Beta):** **`4.0.0-beta.2`** (`31` components: `28` mods/libraries testing `OBE`, `Gnetum`, `ServerCore`, and `Structure Layout Optimizer` without `Fabric Language Kotlin`, plus `3` resource packs) is available on the **Beta** channel on Modrinth while remaining components (`Fast Noise`, `FastQuit`, `Language Reload`, `More Culling`, `Podium`, `ZoomX`, `Low Shield`, `Miniature Shader`) await `26.4.1` updates.
 
 ---
 
